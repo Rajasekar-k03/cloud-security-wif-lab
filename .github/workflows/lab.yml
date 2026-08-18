@@ -16,4 +16,4 @@ jobs:
       - name: Run lab
         run: |
           echo "Cloud Security Architect Lab"
-          echo "Pipeline executed successfully"
+          echo "Pipeline executed successfully1"
